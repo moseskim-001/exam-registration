@@ -1,0 +1,47 @@
+body{
+font-family:Segoe UI;
+background:#eef2f7;
+}
+
+.container{
+width:420px;
+margin:60px auto;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.wide{
+width:800px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin-bottom:10px;
+}
+
+button,.btn{
+display:block;
+background:#111827;
+color:white;
+padding:10px;
+text-decoration:none;
+margin-top:10px;
+text-align:center;
+}
+
+.admin{
+background:#2563eb;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:8px;
+}
